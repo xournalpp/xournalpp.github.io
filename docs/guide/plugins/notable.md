@@ -35,5 +35,7 @@ Xournal++ strokes.
 [Fly-Pie](https://github.com/Schneegans/Fly-Pie) to Xournal++ shortcuts.
 - The [vi-xournalpp plugin](https://github.com/raw-bacon/vi-xournalpp) which allows for vi-style navigation
 between tools in Xournal++.
+- [Xournal++ MCP](https://github.com/Eugeniouo/xournalpp-mcp) combines a Lua plugin and local Model Context Protocol server
+to read notebooks and insert AI-assisted editable drawings, text and pages (Windows x64 pilot).
 
 If you build an interesting plugin that you would like to share, feel free to submit your PR!
