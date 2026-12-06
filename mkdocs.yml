@@ -20,6 +20,7 @@ nav:
          - Pen and Highlighter tools: guide/tools/pen.md
          - Eraser tool: guide/tools/eraser.md
          - Selection and Snapping tools: guide/tools/selecsnap.md
+         - Vertical space tool: guide/tools/vertical-space.md
          - LaTeX tool: guide/tools/latex.md
          - PDF tools: guide/tools/pdf_tools.md
          - Geometry tools: guide/tools/geometry.md
