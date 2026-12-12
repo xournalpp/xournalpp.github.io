@@ -36,6 +36,6 @@ Xournal++ strokes.
 - The [vi-xournalpp plugin](https://github.com/raw-bacon/vi-xournalpp) which allows for vi-style navigation
 between tools in Xournal++.
 - [Xournal++ MCP](https://github.com/Eugeniouo/xournalpp-mcp) combines a Lua plugin and local Model Context Protocol server
-to read notebooks and insert AI-assisted editable drawings, text and pages (Windows x64 pilot).
+to read notebooks and add editable strokes and text to saved pages (Windows x64 and Linux x64).
 
 If you build an interesting plugin that you would like to share, feel free to submit your PR!
